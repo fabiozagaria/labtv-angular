@@ -1,5 +1,11 @@
 # LabTV — Catalogo cinematografico Angular
 
+## English overview
+
+An Angular film discovery app powered by The Movie Database (TMDB). Search for films and browse their details, credits, and similar titles. The client uses HttpClient, RxJS, and typed API models.
+
+[Live demo](https://lab-tv.vercel.app/) · [Local setup](#avvio-in-locale)
+
 ![Versione](https://img.shields.io/badge/versione-1.0.0-blue)
 ![Stato](https://img.shields.io/badge/stato-release%20stabile-brightgreen)
 
